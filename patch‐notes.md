@@ -1,8 +1,5 @@
 # Patch notes
 
-## 1.9.8
-- Hotfix
-
 ## 1.9.7
 - High Caliber Weapon Pack update
 - Added list of financial supporters to About section. If anybody of you mentioned there wouldn't want be there, let me know
