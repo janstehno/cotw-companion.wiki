@@ -1,0 +1,3 @@
+# Matmat's multi trophy mounts
+
+Lightweight and easy-to-understand feature located under the `other` section. The list contains all possible multi trophy mounts available for assembly in the in-game trophy lodge. The feature tells you if you have the required animals in the `trophy lodge` to assemble at least `one` multi trophy mount. More information about the `trophy lodge` is [here](#catch-book--trophy-lodge). This feature unfortunately does not offer anything else. Suggestions for improvements can be posted [here](https://github.com/janstehno/cotw-companion/discussions).
