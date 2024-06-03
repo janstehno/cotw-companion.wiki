@@ -12,6 +12,6 @@ As the feature runs automatically, you will probably not need to see the handles
 
 ### Entry
 
-Each entry in the list contains an animal name, class, and schedule. The schedule is shown for the current hour and the next 2 hours. Optionally the entry can also show if the animal is properly huntable by selected loadout. More information about `loadouts` is [here](#loadouts).
+Each entry in the list contains an animal name, class, and schedule. The schedule is shown for the current hour and the next 2 hours. Optionally the entry can also show if the animal is properly huntable by selected loadout. More information about `loadouts` is [here](/janstehno/cotw-companion/wiki/Loadouts).
 
-You can see the `animal's detailed information` screen by `tapping` the entry. You can also create a new `catch book` entry by `swiping` the need zones entry to the `right`. More information about the `catch book` is [here](#catch-book--trophy-lodge).
+You can see the `animal's detailed information` screen by `tapping` the entry. You can also create a new `catch book` entry by `swiping` the need zones entry to the `right`. More information about the `catch book` is [here](/janstehno/cotw-companion/wiki/Catch-book-&-trophy-lodge).
