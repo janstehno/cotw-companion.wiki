@@ -1,6 +1,6 @@
 # Catch book & Trophy lodge
 
-Trophy lodge and Catch book offers a way to save your harvests as well as trophies in your trophy lodges. These features are mainly for analysis. Each feature contains a way to create, edit, and delete the entries. Each feature contains a more comprehensive `search bar` and `filter`. The features are too complex to be used as a counter only, you can use counters for that. More information about the counters is [here](#counters).
+Trophy lodge and Catch book offers a way to save your harvests as well as trophies in your trophy lodges. These features are mainly for analysis. Each feature contains a way to create, edit, and delete the entries. Each feature contains a more comprehensive `search bar` and `filter`. The features are too complex to be used as a counter only, you can use counters for that. More information about the counters is [here](/janstehno/cotw-companion/wiki/Counters).
 
 ## How it works
 
@@ -34,7 +34,7 @@ You can create a `catch book` entry by `tapping` the `+` button on the bottom ba
 
 When creating the `catch book` entry you can also see what `trophy lodge` entries of the same animal you already created. You can see the list of the `trophy lodge` entries by `tapping` the `list` button beside the `trophy score` subtitle.
 
-You can create a `catch book` entry not only from the `catch book`, but also from other places. One place you can create the entry from is the `need zones` feature. More information about the `need zones` is [here](#entry). The other place you can create the entry from is the reserve's detail screen. More information about finding the right screen is [here](#browsing).
+You can create a `catch book` entry not only from the `catch book`, but also from other places. One place you can create the entry from is the `need zones` feature. More information about the `need zones` is [here](/janstehno/cotw-companion/wiki/Need-zones). The other place you can create the entry from is the reserve's detail screen. More information about finding the right screen is [here](/janstehno/cotw-companion/wiki/Browsing).
 
 ### Entry
 
