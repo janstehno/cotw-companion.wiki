@@ -20,7 +20,7 @@
 
 ### Traversing
 
-You can traverse through the app mostly by `tapping` everything. Occasionally, you will need to `long-tap` or `swipe`. Finding basic information should be nothing hard. In most cases, the process is simple and intuitive. For example, if you would like to find detailed information about an animal, you can `tap` the `wildlife` section, then scroll through the list and `tap` the entry you want information about.
+You can traverse through the app mostly by `tapping` everything. Occasionally, you will need to `long-tap` or `swipe`. Finding basic information should be nothing hard. In most cases, the process is simple and intuitive. For example, if you would like to find detailed information about an animal, you can `tap` the `wildlife` section, then scroll through the list and `tap` the entry you want information about. To go back, use a `back` icon at the top of the screen.
 
 ### Search bar
 
@@ -29,6 +29,10 @@ Of course, you do not have to always scroll, because there is a `search bar`. Yo
 ### Filter
 
 In most cases, this will be enough. However, there is one more way to reduce the entry list - `filter`. The `filter` can be found right beside the `search bar`. Each list has its `filter`. Therefore each `filter` has different options to choose from. If the `filter` is active, it will be indicated by an orange color of the `filter` icon.
+
+### Fast search
+
+This feature is for finding what you want without using the `traversing`. This feature is under the `fast search` section. It contains the same `search bar` as any other list. After typing in the name of the entry you would like to find, the list will display the closest results of everything available in the app. If you see what you have been looking for, `tap` it for the `detailed information` screen.
 
 # Need zones
 
@@ -40,7 +44,7 @@ To choose a reserve, `tap` the `drop-down` section and `tap` the reserve you are
 
 You can filter the list of animals by choosing the classes you want to show or hide. Classes that are not available in the reserve are greyed out. `Tapping` the appropriate class will enable or disable animals with that class. Based on this the feature will show them in or hide them from the list.
 
-As the feature runs automatically, you will probably not need to see the handles for the time as well as the drop-down for reserve all the time. To hide the controls, `tap` the `interface` icon beside the actual time. The interface will shrink so you can only see the current time and the list of animals.
+As the feature runs automatically, you will probably not need to see the handles for the time as well as the `drop-down` for reserve all the time. To hide the controls, `tap` the `interface` icon beside the actual time. The interface will shrink so you can only see the current time and the list of animals.
 
 ### Entry
 
@@ -243,5 +247,31 @@ At the first or second level, you can change the look of the dots to `circles`. 
 This can be activated in the [settings](#settings). It shows the number of collected zones in the list of `displayed animal zones` at the top of the screen. It is displayed in two versions. If the `leaf` button is not activated, it will show a summary of all three need zones (feeding + resting + drinking) collected for each animal. If the `leaf` button is activated, it will show a count of each need zone collected for each animal. The second version is unavailable if the `performance mode` is on.
 
 # Settings
+
+### Language
+
+Choose a language of the app by `tapping` the `drop-down` menu for languages and `tapping` the one you want.
+
+### Interface
+
+Choose a `light` or `dark` theme by `tapping` the respective option.
+
+### Units
+
+Choose a `metric` or `imperial` units by `tapping` the respective option.
+
+### Other
+
+#### **Map performance mode**<br>
+More information about this option is [here](#map).
+
+#### **Show number of zones**<br>
+More information about this option is [here](#map).
+
+#### **Show only best weapons**<br>
+This option affects a list of `recommended weapons` on the `animal detailed information` screen. Unless this option is selected, the list of recommended weapons contains all weapons you can properly hunt the animal with. If the option is selected, the list of weapons will contain weapons of each type with the best `penetration`. If possible, one weapon is displayed from the base game and one from DLC.
+
+#### **Show percent chance for fur types**<br>
+This option affects lists on the `animal detailed information` and `fur detailed information` screens. If the option is selected, the lists will contain the `percent chance`. The chance determines how possible it is the animal will \'spawn\' with the respective fur type. This is not information obtainable from the game but it is `data-mined` from the game files. Use it only for your needs and `do not share` the values anywhere. They were collected by **Ramalamadingdong7**. The original values can be found [here](https://www.nexusmods.com/thehuntercallofthewild/mods/41?tab=articles).
 
 # FAQ
