@@ -1,6 +1,6 @@
 # Counters
 
-The counters feature provides a simple functionality for counting your animal harvests. It is for players who like to grind for the trophies and care more about the number of them rather than the trophy itself. For a more sophisticated way of logging your harvests, use the `catch book` feature. More information about the `catch book` is [here](#catch-book--trophy-lodge).
+The counters feature provides a simple functionality for counting your animal harvests. It is for players who like to grind for the trophies and care more about the number of them rather than the trophy itself. For a more sophisticated way of logging your harvests, use the `catch book` feature. More information about the `catch book` is [here](/janstehno/cotw-companion/wiki/Catch-book-&-trophy-lodge).
 
 ## How it works
 
@@ -12,7 +12,7 @@ The counters have two parts, a group of counters and counters themselves. To cre
 This button will show a help screen. In case you need a quick reference of how the feature works, you can find it there.
 
 #### **File**<br>
-This button works the same way as the one in the `catch book & trophy lodge` feature. More information about the `file` button is [here](#file).
+This button works the same way as the one in the `catch book & trophy lodge` feature. More information about the `file` button is [here](/janstehno/cotw-companion/wiki/Catch-book-&-trophy-lodge#file).
 
 ### Group
 
