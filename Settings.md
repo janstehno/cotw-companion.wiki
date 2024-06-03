@@ -15,10 +15,10 @@ Choose a `metric` or `imperial` units by `tapping` the respective option.
 ### Other
 
 #### **Map performance mode**<br>
-More information about this option is [here](#map).
+More information about this option is [here](/janstehno/cotw-companion/wiki/Map#options).
 
 #### **Show number of zones**<br>
-More information about this option is [here](#map).
+More information about this option is [here](/janstehno/cotw-companion/wiki/Map#options).
 
 #### **Show only best weapons**<br>
 This option affects a list of `recommended weapons` on the `animal detailed information` screen. Unless this option is selected, the list of recommended weapons contains all weapons you can properly hunt the animal with. If the option is selected, the list of weapons will contain weapons of each type with the best `penetration`. If possible, one weapon is displayed from the base game and one from DLC.
