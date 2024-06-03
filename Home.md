@@ -20,7 +20,7 @@
 
 ### Traversing
 
-You can traverse through the app mostly by `tapping` everything. Occasionally, you will need to `hold` or `swipe`. Finding basic information should be nothing hard. In most cases, the process is simple and intuitive. For example, if you would like to find detailed information about an animal, you can `tap` the `wildlife` section, then scroll through the list and `tap` the entry you want information about.
+You can traverse through the app mostly by `tapping` everything. Occasionally, you will need to `long-tap` or `swipe`. Finding basic information should be nothing hard. In most cases, the process is simple and intuitive. For example, if you would like to find detailed information about an animal, you can `tap` the `wildlife` section, then scroll through the list and `tap` the entry you want information about.
 
 ### Search bar
 
@@ -36,7 +36,7 @@ The need zones feature can be found in the `tools` section. It provides a conven
 
 ## How it works
 
-To choose a reserve, `tap` the `drop-down` section and `tap` the reserve you are playing on from the list. To select a time, `hold` and `move` the appropriate handle, for either hours or minutes. Choose the one you also have in the game. If you then `tap` play, the feature will try to \'keep up\' with the game, so it always shows you the current schedule based on your in-game time. To stop the feature from keeping the time up-to-date, `tap` stop.
+To choose a reserve, `tap` the `drop-down` section and `tap` the reserve you are playing on from the list. To select a time, `tap` and `move` the appropriate handle, for either hours or minutes. Choose the one you also have in the game. If you then `tap` play, the feature will try to \'keep up\' with the game, so it always shows you the current schedule based on your in-game time. To stop the feature from keeping the time up-to-date, `tap` stop.
 
 You can filter the list of animals by choosing the classes you want to show or hide. Classes that are not available in the reserve are greyed out. `Tapping` the appropriate class will enable or disable animals with that class. Based on this the feature will show them in or hide them from the list.
 
@@ -195,7 +195,7 @@ You can change the value of the counter in two ways - up and down. You can incre
 
 ### Reorderable
 
-Both lists are reorderable. It means that you can change the order of the groups or counters. You can reorder entries by `holding` and `moving` the entry to the position you want the entry to be at.
+Both lists are reorderable. It means that you can change the order of the groups or counters. You can reorder entries by `long-tapping` and `moving` the entry to the position you want the entry to be at.
 
 # Planner
 
@@ -211,9 +211,36 @@ The trees then work just like proficiency trees in the game. Proficiency is unlo
 You can `tap` the `proficiency` icon to use the points. Using points on the `proficiency` will set it active. Active `proficiency` is indicated by an orange color of the dot under the proficiency icon. Dots determine how many levels the proficiency has.
 
 #### **Show detail**<br>
-You can show a `proficiency` detailed information screen by `holding` the `proficiency` icon.
+You can show a `proficiency` detailed information screen by `long-tapping` the `proficiency` icon.
 
 # Map
+
+Map is the most important thing when you are looking for places to hunt a certain animal. Maps are designed so they provide the best information about animal's home ranges. Maps also provide locations of outposts, lookout towers, and hides.
+
+The locations are collected only by me. Therefore it is important to keep in mind that the locations will be missing or will be at different places than you have them. It is highly recommended to take them only as an aid to approximate animal's home ranges.
+
+## How it works
+
+The `lightbulb` button will show a help screen. In case you need a quick reference of how the feature works, you can find it there.
+
+You can move and zoom the map like any other. To show the locations of either `buildings` or `zones` you need to activate them in the filter. Filter can be opened by `tapping` the `menu` button on the bottom bar. In the filter, to show a building, `tap` the respective button. To show an animal's zones, `tap` the respective entry. If you want to show all zones `tap` the `circle` button beside the subtitle. You can hide them all by doing the same action.
+
+#### **Displayed**<br>
+After turning on the locations, they will be shown on the map. Buildings are shown as a white icon of the respective building. Animal zones are shown by `colored dots`. The color of the dot is based on the animal the dot belongs to. The `color` of the dots can be changed to the color of the `need zone` it represents (`feeding` is green, `resting` is yellow, and `drinking` is blue). To do so, `tap` the `leaf` button on the bottom menu. A list of `displayed animal zones` with respective colors will also be shown at the top of the screen.
+
+To hide the controls, `long-tap` the screen.
+
+## Options
+
+#### **Performance mode**<br>
+The performance mode can be activated in the [settings](#settings). It is highly recommended for less performant devices. The mode will reduce the amount of zones shown on the map by `generalizing zones` that are close to each other. This may result in the dots being at places they should not be normally. 
+
+The map is divided into three zoom levels. The `first` zoom level is the initial one. It shows outposts, lookouts, and `the most generalized` locations of animals. If you zoom in more you will get to the `second` zoom level. It shows outposts, lookouts, hides, and `less generalized` positions of animals compared to the first level. The `third` zoom level can be reached by zooming almost all the way. It shows outposts, lookouts, hides, and the `exact locations` as if the performance mode was turned off.
+
+At the first or second level, you can change the look of the dots to `circles`. The `circles` will represent the home ranges much more clearly. You can change the dots to circles by `tapping` the `circle` button on the bottom menu. This option will become unavailable in the third level where the `leaf` button becomes available in return.
+
+#### **Number of zones**<br>
+This can be activated in the [settings](#settings). It shows the number of collected zones in the list of `displayed animal zones` at the top of the screen. It is displayed in two versions. If the `leaf` button is not activated, it will show a summary of all three need zones (feeding + resting + drinking) collected for each animal. If the `leaf` button is activated, it will show a count of each need zone collected for each animal. The second version is unavailable if the `performance mode` is on.
 
 # Settings
 
