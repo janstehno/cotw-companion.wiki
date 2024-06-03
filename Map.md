@@ -18,11 +18,11 @@ To hide the controls, `long-tap` the screen.
 ## Options
 
 #### **Performance mode**<br>
-The performance mode can be activated in the [settings](#settings). It is highly recommended for less performant devices. The mode will reduce the amount of zones shown on the map by `generalizing zones` that are close to each other. This may result in the dots being at places they should not be normally. 
+The performance mode can be activated in the [settings](/janstehno/cotw-companion/wiki/Settings). It is highly recommended for less performant devices. The mode will reduce the amount of zones shown on the map by `generalizing zones` that are close to each other. This may result in the dots being at places they should not be normally. 
 
 The map is divided into three zoom levels. The `first` zoom level is the initial one. It shows outposts, lookouts, and `the most generalized` locations of animals. If you zoom in more you will get to the `second` zoom level. It shows outposts, lookouts, hides, and `less generalized` positions of animals compared to the first level. The `third` zoom level can be reached by zooming almost all the way. It shows outposts, lookouts, hides, and the `exact locations` as if the performance mode was turned off.
 
 At the first or second level, you can change the look of the dots to `circles`. The `circles` will represent the home ranges much more clearly. You can change the dots to circles by `tapping` the `circle` button on the bottom menu. This option will become unavailable in the third level where the `leaf` button becomes available in return.
 
 #### **Number of zones**<br>
-This can be activated in the [settings](#settings). It shows the number of collected zones in the list of `displayed animal zones` at the top of the screen. It is displayed in two versions. If the `leaf` button is not activated, it will show a summary of all three need zones (feeding + resting + drinking) collected for each animal. If the `leaf` button is activated, it will show a count of each need zone collected for each animal. The second version is unavailable if the `performance mode` is on.
+This can be activated in the [settings](/janstehno/cotw-companion/wiki/Settings). It shows the number of collected zones in the list of `displayed animal zones` at the top of the screen. It is displayed in two versions. If the `leaf` button is not activated, it will show a summary of all three need zones (feeding + resting + drinking) collected for each animal. If the `leaf` button is activated, it will show a count of each need zone collected for each animal. The second version is unavailable if the `performance mode` is on.
