@@ -11,15 +11,15 @@
 [Counters](#counters)<br>
 [Planner](#planner)<br>
 
-### Other
+### Interface
 [Settings](#settings)<br>
-[Notes](#notes)<br>
+[FAQ](#faq)<br>
 
 # Browsing
 
 ### Traversing
 
-You can traverse through the app mostly by `tapping` everything. Occasionally, you will need to `hold` or `swipe`. Finding basic information should be nothing hard. For example, if you would like to find detailed information about an animal, you can `tap` the `wildlife` section, then scroll through the list and `tap` on the entry you want. In most cases, this is the whole process of finding detailed information screens for anything.
+You can traverse through the app mostly by `tapping` everything. Occasionally, you will need to `hold` or `swipe`. Finding basic information should be nothing hard. In most cases, the process is simple and intuitive. For example, if you would like to find detailed information about an animal, you can `tap` the `wildlife` section, then scroll through the list and `tap` the entry you want information about.
 
 ### Search bar
 
@@ -45,7 +45,7 @@ As the feature runs automatically, you will probably not need to see the handles
 
 Each entry in the list contains an animal name, class, and schedule. The schedule is shown for the current hour and the next 2 hours. Optionally the entry can also show if the animal is properly huntable by selected loadout. More information about `loadouts` is [here](#loadouts).
 
-You can see the animal's detailed information screen by `tapping` the entry. You can also create a new `catch book` entry by `swiping` the need zones entry to the `right`. More information about the `catch book` is [here](#catch-book--trophy-lodge).
+You can see the `animal's detailed information` screen by `tapping` the entry. You can also create a new `catch book` entry by `swiping` the need zones entry to the `right`. More information about the `catch book` is [here](#catch-book--trophy-lodge).
 
 # Catch book & Trophy lodge
 
@@ -59,7 +59,7 @@ You can use the `search bar` and `filter` the same way as any other in the app. 
 ### Bottom bar
 
 #### **Lightbulb**<br>
-This button will show a help screen. In case you will need a quick reference of how the feature works, you can find it there.
+This button will show a help screen. In case you need a quick reference of how the feature works, you can find it there.
 
 #### **Stats**<br>
 This button will show an analytics screen. The analytics screen shows you how many entries you have, as well as how many entries with certain trophy ratings you have, or how many entries with certain fur rarities you have.
@@ -85,11 +85,13 @@ When creating the `catch book` entry you can also see what `trophy lodge` entrie
 
 You can create a `catch book` entry not only from the `catch book`, but also from other places. One place you can create the entry from is the `need zones` feature. More information about the `need zones` is [here](#entry). The other place you can create the entry from is the reserve's detail screen. More information about finding the right screen is [here](#browsing).
 
+### Entry
+
 #### **Edit entry**<br>
 You can edit a created entry by `swiping` it to the `right`. Form like the one for creating will appear. But instead of choosing everything, the entry's properties will be shown. You can edit them the same way you select them when creating the entry.
 
 #### **Delete entry**<br>
-You can delete an entry by `double-tapping` it. When deleting an entry a `snack bar` appears to inform you about the deletion. For a short amount of time, you can restore the entry by `tapping` the `restore` button on the `snack bar`.
+You can delete an entry by `double-tapping` it. When deleting an entry a `snack bar` appears to inform you about the deletion. For a brief moment, you can restore the entry by `tapping` the `restore` button on the `snack bar`.
 
 #### **Move entry**<br>
 Entries you create in the `catch book` can also be moved to the `trophy lodge` (something like taxidermizing the animal harvest). You can do so by `swiping` the entry to the `left`. It can also be moved back from the `trophy lodge` by `swiping` it the same way.
@@ -103,6 +105,8 @@ Unlike the `catch book` feature, this button contains only `show-date-time` and 
 Like the `catch book` feature, you can create a `trophy lodge` entry by `tapping` the `+` button on the bottom bar. The app will show you a screen with the form. In this form, you can choose `date and time`, `animal`, its `gender`, `fur type`, `trophy score` and `weight`, and `trophy rating`. As trophy lodge entries in the game do not show what reserve the animal was hunted in and what harvest check you passed, the form does not allow you to choose these. To add the entry into the `trophy lodge` you need to `tap` the `add` button at the bottom of the form.
 
 And just like the `catch book` feature, you can see already created `trophy lodge` entries of the same animal by `tapping` the `list` button beside the `trophy score` subtitle.
+
+### Entry
 
 #### **Edit entry**<br>
 It works the same way as in the `catch book`. More information about this is [here](#edit-entry).
@@ -118,6 +122,34 @@ Moving a `trophy lodge` entry is possible only if the entry was created in the `
 Lightweight and easy-to-understand feature located under the `other` section. The list contains all possible multi trophy mounts available for assembly in the in-game trophy lodge. The feature tells you if you have the required animals in the `trophy lodge` to assemble at least `one` multi trophy mount. More information about the `trophy lodge` is [here](#catch-book--trophy-lodge). This feature unfortunately does not offer anything else. Suggestions for improvements can be posted [here](https://github.com/janstehno/cotw-companion/discussions).
 
 # Loadouts
+
+The loadouts feature offers you a way to create and \'use\' your in-game loadouts within the app. You can create, edit, and delete the loadouts. Created loadout has name and lists of ammunition and/or callers. You can `select` the loadout to see if you can hunt the animal properly with the selected loadout. Hunt properly meaning you can call the animal with one of the callers and shoot the animal with one of the ammunition without reducing its final trophy rating.
+
+## How it works
+
+### Bottom bar
+
+#### **File**<br>
+This button works the same way as the one in the `catch book & trophy lodge` feature. More information about the `file` button is [here](#file).
+
+#### **Create loadout**<br>
+You can create a `loadout` by `tapping` the `+` button on the bottom bar. The app will show you a screen with a form. In this form, you need to choose a `name` and add at least `one` ammunition or caller. Selecting ammunition or caller is simple. You can `tap` the `plus` or `minus` to add or remove the item respectively. You can also search for the items through the `search bar`. You can search for ammunition by `ammunition name` or `weapon name`. To add the loadout into the `loadouts` you need to `tap` the `add` button at the bottom of the form.
+
+### Loadout
+
+#### **Edit loadout**<br>
+You can edit a created loadout by `swiping` it to the `right`. Form like the one for creating will appear. But instead of choosing everything, the loadout's properties will be shown. You can edit them the same way you select them when creating the loadout.
+
+#### **Delete loadout**<br>
+You can delete a created loadout by `swiping` it to the `left`. When deleting a loadout a `snack bar` appears to inform you about the deletion. For a brief moment, you can restore the loadout by `tapping` the `restore` button on the `snack bar`.
+
+#### **Show loadout equipment**<br>
+You can show the equipment in the loadout by `double-tapping` the loadout. The loadout view will expand and show you a list of ammunition and callers it contains.
+
+#### **Activate loadout**<br>
+To activate a loadout, `tap` it. If the loadout is activated, it will be indicated by an orange indicator. Once activated the loadout will stay active until the app is shut down. You will need to reactivate the loadout each time you start the app.
+
+If any loadout is activated, certain features or lists will use the loadout equipment to show you if it is possible to call the animal by one of the callers the loadout contains. And if the animal is properly huntable with one of the ammunition the loadout contains. Feature using the loadout is `need zones`. More information about `need zones` is [here](#need-zones). And screen using the loadout is `reserve's detailed information`. More information about finding the right screen is [here](#browsing).
 
 # Counters
 
