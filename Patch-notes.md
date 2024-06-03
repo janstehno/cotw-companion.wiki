@@ -1,1 +1,259 @@
 # Patch notes
+
+### 1.9.7 - High Caliber Weapon Pack Update
+- added information about new weapons
+- added a list of financial supporters to the about section (let me know if you wouldn't want to be there)
+
+### 1.9.6
+- added Chinese language support
+
+### 1.9.1 - 1.9.5
+- **Hotfix**
+
+### 1.9.0 - New Year Update
+- added a planner for skills and perks (translated into English and Czech)
+- added missions for each reserve (translated into English and Czech)
+- added counters
+- added matmat's multi trophy mounts
+
+### 1.8.6 - 1.8.9
+- **Hotfix**
+
+### 1.8.5
+- changed the export option so the user can change where the file will be exported to
+
+### 1.8.3 - 1.8.4
+- **Hotfix**
+
+### 1.8.2
+- added map performance mode to the settings
+
+### 1.8.1
+- **Hotfix**
+
+### 1.8.0
+- changed the home screen
+- added fast search
+
+### 1.7.9 - Ambusher Pack Update
+- added information about new weapons
+
+### 1.7.8
+- **Hotfix**
+
+### 1.7.7
+- added new statistics for recorded harvests
+
+### 1.7.4 - 1.7.6
+- **Hotfix**
+
+### 1.7.3
+- added filter option for general lists
+
+### 1.6.8 - 1.7.2
+- **Hotfix**
+
+### 1.6.7
+- added option to allow the user to set whatever trophy rating when creating logs (already created logs will stay the same unless manually changed)
+
+### 1.6.6 - Emerald Coast Australia Update
+- added information about new animals
+- added a new map
+- added a help section for maps
+- added a tag for animals who make diamonds as females only
+- added a tag for animals that should be downed while flying for a full trophy rating
+- changed the class filter in the need zones feature
+- changed time progression to better reflect the in-game one
+
+### 1.6.5
+- changed the need zones feature so it shows what zone the animal is in and will be in the next two hours
+- added a slider to the need zones feature to allow the user to filter animals based on their class
+- added a filter for the weapon list
+
+### 1.6.2 - 1.6.4
+- **Hotfix**
+
+### 1.6.1
+- added scrollbars
+
+### 1.6.0
+- changed maps due to performance issues
+
+### 1.5.9 - Hunter Power Pack Update
+- added information about new weapons
+
+### 1.5.8
+- added zoom feature for maps
+
+### 1.5.7
+- **Hotfix**
+
+### 1.5.6
+- added Hungarian language support
+
+### 1.5.5
+- added edit option for loadouts
+
+### 1.5.2 - 1.5.4
+- **Hotfix**
+
+### 1.5.1 - New England Mountains Update
+- added information about new animals
+- added a new map
+
+### 1.5.0
+- fixed a few problems when creating an entry in the catch book and trophy lodge
+- changed word values (mostly from rare to uncommon) of furs for almost every animal (percent values remained the same)
+
+### 1.4.9
+- added Turkish language support
+
+### 1.4.8
+- **Hotfix**
+
+### 1.4.7
+- added a back button for each page
+
+### 1.4.6
+- app released for iOS
+
+### 1.4.5 - Assorted Sidearms Pack Update
+- added information about new weapons
+- added a switch for dots and circles for maps
+- catch book and trophy lodge now detect corrupted logs
+
+### 1.4.4
+- **Hotfix**
+
+### 1.4.3
+- added a detail view for loadouts
+
+### 1.4.2
+- **Hotfix**
+
+### 1.4.1
+- added compact view for need zones feature (works only in portrait mode)
+- added loadouts feature
+
+### 1.4.0 - Revontuli Coast Update
+- added information about new animals
+- added a new map
+- changed animal's recommended weapons list so it shows ammo instead of a weapon for shotguns and bows/crossbows
+
+### 1.3.9
+- changed the catch book and trophy lodge features so they load data separately
+
+### 1.3.8
+- **Hotfix**
+
+### 1.3.7
+- **Hotfix**
+
+### 1.3.6
+- added export / import option for the catch book and trophy lodge feature
+- added animal anatomy
+- added option for animal's recommended weapons to show only the best ones
+- added option to the need zones feature and reserve's animal list so the user can create a new catch book entry from there
+- changed map zones
+
+### 1.3.5
+- **Hotfix**
+
+### 1.3.4
+- added great ones
+- changed catch book and trophy lodge feature
+
+### 1.3.3
+- **Hotfix**
+
+### 1.3.2
+- added Japanese language support
+- added trophy lodge feature
+
+### 1.3.1 - Modern Rifle Pack Update
+- added information about new weapons
+- added catch book feature
+- added percentage chance for fur types
+
+### 1.3.0
+- app re-released for Android
+- migration of the whole app to the new programming environment
+
+### 1.2.9
+- **Hotfix**
+
+### 1.2.8
+- changed landscape view
+
+### 1.2.7
+- added required changes for colorblind users
+- changed need zones so they update over time
+
+### 1.2.6
+- **Hotfix**
+
+### 1.2.5 - Mississippi Acres Preserve Update
+- added information about new animals
+- added a new map
+
+### 1.2.4
+- **Hotfix**
+
+### 1.2.3
+- changed dark mode so it persists
+
+### 1.2.2
+- **Hotfix**
+
+### 1.2.1
+- **Hotfix**
+
+### 1.2.0 - Rancho Del Arroyo Update
+- added information about new animals
+- added a new map
+
+### 1.1.4 - 1.1.9
+- **Hotfix**
+
+### 1.1.3
+- added temporary dark mode
+- changed need zones so they update based on set hour
+
+### 1.1.2
+- **Hotfix**
+
+### 1.1.1
+- added language selection to the settings
+
+### 1.1.0
+- added Portuguese language support
+- added fur rarity for each animal
+- added information about ammunition
+- changed need zones for animals
+
+### 1.0.7 - 1.0.9
+- **Hotfix**
+
+### 1.0.6
+- added recommended callers for each reserve
+
+### 1.0.5 - Te Awaroa National Park Update
+- added information about new animals
+- added a new map
+
+### 1.0.4
+- added information about callers
+
+### 1.0.3
+- **Hotfix**
+
+### 1.0.2
+- added information about weapons
+
+### 1.0.1
+- **Hotfix**
+
+### 1.0.0
+- added information about animals
+- added semi-working maps
+- added English, Czech, Russian, Polish, German, French, and Spanish language support
