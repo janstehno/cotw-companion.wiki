@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.9.8 - Pre-Sundarpatan Update
+- updated home screen
+- fixed various performance issues
+- mostly refactoring of the code
+
 ### 1.9.7 - High Caliber Weapon Pack Update
 - added information about new weapons
 - added a list of financial supporters to the about section (let me know if you wouldn't want to be there)
