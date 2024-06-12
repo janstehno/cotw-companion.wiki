@@ -1,5 +1,8 @@
 # Patch notes
 
+### 1.9.8
+- **Hotfix**
+
 ### 1.9.8 - Pre-Sundarpatan Update
 - updated home screen
 - fixed various performance issues
