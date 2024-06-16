@@ -1,6 +1,6 @@
 # Patch notes
 
-### 1.9.9 - 1.9.11
+### 1.9.9 - 1.9.12
 - **Hotfix**
 
 ### 1.9.8 - Pre-Sundarpatan Update
