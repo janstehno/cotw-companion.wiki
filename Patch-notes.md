@@ -1,5 +1,12 @@
 # Patch notes
 
+### 1.10.0 - Sundarpatan Update
+- added information about new animals
+- added information about new weapon
+- added a new map
+- fixed various functionality issues
+- fixed various performance issues
+
 ### 1.9.9 - 1.9.12
 - **Hotfix**
 
