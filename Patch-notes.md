@@ -1,5 +1,9 @@
 # Patch notes
 
+### 1.10.1
+- fixed reserves list not loading issue for iOS devices (could result in less performant behaviour)
+- updated wrong and missing fur types for Sundarpatan animals
+
 ### 1.10.0 - Sundarpatan Update
 - added information about new animals
 - added information about new weapon
