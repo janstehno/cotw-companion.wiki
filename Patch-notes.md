@@ -1,5 +1,13 @@
 # Patch notes
 
+### 1.10.3
+- added Hunting pass feature
+- added recommended weapons for each reserve
+
+### 1.10.2
+- fixed need zones for Brown, Black, and Grizzly Bear
+- fixed other minor issues
+
 ### 1.10.1
 - fixed reserves list not loading issue for iOS devices (could result in less performant behaviour)
 - updated wrong and missing fur types for Sundarpatan animals
