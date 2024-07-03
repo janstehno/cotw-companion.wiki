@@ -1,5 +1,8 @@
 # Patch notes
 
+### 1.10.5
+- fixed Spanish language not working properly
+
 ### 1.10.4
 - fixed Hunting pass not working properly
 
