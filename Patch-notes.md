@@ -1,5 +1,8 @@
 # Patch notes
 
+### 1.10.4
+- fixed Hunting pass not working properly
+
 ### 1.10.3
 - added Hunting pass feature
 - added recommended weapons for each reserve
