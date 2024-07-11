@@ -1,5 +1,11 @@
 # Patch notes
 
+### 1.10.6
+- added Great One tag to reserve animal list
+- added option to display detailed information about animal from the map animal list
+- added option to create a Catch book entry from the map animal list
+- fixed minor issues
+
 ### 1.10.5
 - fixed Spanish language not working properly
 
