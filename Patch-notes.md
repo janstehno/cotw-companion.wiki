@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.10.7
+- added Great One variants
+- minor UI changes
+- fixed minor issues
+
 ### 1.10.6
 - added Great One tag to reserve animal list
 - added option to display detailed information about animal from the map animal list
