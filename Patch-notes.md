@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.10.8
+- adjusted Gandhare Rifle class range
+- minor UI fixes
+- fixed minor issues
+
 ### 1.10.7
 - added Great One variants
 - minor UI changes
