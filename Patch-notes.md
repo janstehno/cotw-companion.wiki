@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.10.9
+- added information about the Salzwiesen Park
+- added information about the Hunter's Choice: Bolt Action Rifle Pack
+- fixed minor issues
+
 ### 1.10.8
 - adjusted Gandhare Rifle class range
 - minor UI fixes
