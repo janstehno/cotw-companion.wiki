@@ -1,5 +1,11 @@
 # Patch notes
 
+### 1.10.10 - QoL Update #1
+- adjusted information about maximum trophy scores and maximum weights
+- maximum trophy scores and maximum weights moved to a danger section in the settings and you can turn them on only there
+- adjusted information about fur types and their percent chances
+- fixed minor issues
+
 ### 1.10.9 - Salzwiesen Park Update
 - added information about the Salzwiesen Park
 - added information about the Hunter's Choice: Bolt Action Rifle Pack
