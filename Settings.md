@@ -25,7 +25,7 @@ This option affects a list of `recommended weapons` on the `animal detailed info
 
 ***
 ### Danger section
-Section where you can control data-mined information¨. This information **is not obtainable** from the game but it is `data-mined` from the game files. Use it only for your own purposes and `do not share` the values anywhere.
+Section where you can control data-mined information. This information **is not obtainable** from the game but it is `data-mined` from the game files. Use it only for your own purposes and `do not share` the values anywhere.
 
 #### **Percentage chance for fur type**<br>
 This option affects lists on the `animal detailed information` and `fur detailed information` screens. If the option is selected, the lists will contain the `percent chance`. The chance determines how possible it is the animal will \'spawn\' with the respective fur type.
