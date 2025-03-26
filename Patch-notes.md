@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.10.12 - Rapid Hunt Rifle Pack Update
+- added Rapid Hunt Rifle Pack weapons
+- updated map zones for Te Awaroa National Park
+- fixed minor issues
+
 ### 1.10.11 - QoL Update #2
 - added fur-type preview images
 - updated anatomy preview images
