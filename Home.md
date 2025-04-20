@@ -3,6 +3,9 @@
 ### Getting started
 [Browsing](/janstehno/cotw-companion/wiki/Browsing)<br>
 
+### Core
+[Fur rarity](/janstehno/cotw-companion/wiki/Fur-Rarity)<br>
+
 ### Tools
 [Need zones](/janstehno/cotw-companion/wiki/Need-zones)<br>
 [Trophy lodge & Catch book](/janstehno/cotw-companion/wiki/Catch-book-&-trophy-lodge)<br>
