@@ -14,7 +14,7 @@ This feature is for finding what you want without using the `traversing`. This f
 
 ### Filter
 
-In most cases, this will be enough. However, there is one more way to reduce the entry list - `filter`. The `filter` can be found right beside the `search bar`. Each list has its `filter`. Therefore, each `filter` has different options to choose from. If the `filter` is active, it will be indicated by an orange color of the `filter` icon.
+In most cases, the browsing and searching will be enough. However, there is one more way to find what you are looking for even more specifically - by `filter`. The `filter` can be found right beside the `search bar`. Each list has its `filter`. Therefore, each `filter` has different options to choose from. If the `filter` is active, it will be indicated by an orange color of the `filter` icon.
 
 #### Logical operations
 The filter can also have an option to select a `logical operation`. This operation is mostly used for ranges (weapon classes, for example), where you can select if you want to filter with `OR`, `AND`, or `NOT` operation.
