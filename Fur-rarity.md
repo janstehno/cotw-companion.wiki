@@ -23,8 +23,8 @@ Fur rarity describes how difficult it is to obtain a specific type of animal fur
 
 - Rare – Very low appearance rate.
 
-  - percentage range is `~0.05% - ~1%` for current in-game furs and `0.005%` for Bobwhite Quail
-  - chance ranges from about `1 in 100` to `1 in 2 000` and `1 in 20 000` for Bobwhite Quail
+  - percentage range is `~0.01% - ~1%` for current in-game furs
+  - chance ranges from about `1 in 100` to `1 in 10 000`
   - hard to obtain
 
 - Mission – Found only in missions.
