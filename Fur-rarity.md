@@ -1,6 +1,6 @@
 # Fur rarity
 
-## What is it?
+### What is it?
 Fur rarity describes how difficult it is to obtain a specific type of animal fur. The higher the rarity, the more exclusive and harder to find the fur is. The rarity is automatically calculated using a combination of certain values and conditions.
 
 ### Values used in the calculation
