@@ -1,3 +1,5 @@
+`Note: This feature was removed`
+
 # Loadouts
 
 The loadouts feature offers you a way to create and \'use\' your in-game loadouts within the app. You can create, edit, and delete the loadouts. Created loadout has name and lists of ammunition and/or callers. You can `select` the loadout to see if you can hunt the animal properly with the selected loadout. Hunt properly meaning you can call the animal with one of the callers and shoot the animal with one of the ammunition without reducing its final trophy rating.
