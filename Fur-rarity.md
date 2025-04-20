@@ -28,4 +28,3 @@ Fur rarity describes how difficult it is to obtain a specific type of animal fur
   - hard to obtain
 
 - Mission – Found only in missions.
-- Great One – Unique and difficult to obtain.
