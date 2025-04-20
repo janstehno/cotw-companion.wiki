@@ -1,5 +1,13 @@
 # Patch notes
 
+### 1.11.1 - QoL Update #3
+- merged "very rare" and "rare" fur rarity into "rare" only, you can find more information about fur rarity [here](https://github.com/janstehno/cotw-companion/wiki/Fur-Rarity)
+- merged Trophy lodge and Catch book features
+- updated all filters, some got an option to select between logical operations (and, or, and not)
+- moved Fast search to the home screen for easier and more convenient access
+- removed Loadouts feature (decided based on the survey)
+- fixed minor issues
+
 ### 1.10.12 - Rapid Hunt Rifle Pack Update
 - added Rapid Hunt Rifle Pack weapons
 - updated map zones for Te Awaroa National Park
