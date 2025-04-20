@@ -6,7 +6,7 @@ Fur rarity describes how difficult it is to obtain a specific type of animal fur
 ### Values used in the calculation
 - Basic percentage – How often the fur appears overall.
 - Gender availability – Whether the fur is available to both males and females, or only one gender.
-- Weighted rarity – A mathematical formula that emphasizes extreme rarity by squaring the percentage chance and scaling it (percent² / 20). This highlights small differences more strongly, especially for rare furs.
+- Weighted rarity – A mathematical formula that emphasizes extreme rarity by squaring the percentage chance and scaling it - `percent² / 20`. This highlights small differences more strongly, especially for rare furs.
 
 ### Current rarity levels
 - Common – Appears frequently across animals.
