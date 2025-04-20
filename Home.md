@@ -8,7 +8,7 @@
 
 ### Tools
 [Need zones](/janstehno/cotw-companion/wiki/Need-zones)<br>
-[Trophy lodge & Catch book](/janstehno/cotw-companion/wiki/Catch-book-&-trophy-lodge)<br>
+[Catch book](/janstehno/cotw-companion/wiki/Catch-book)<br>
 [Matmat's multi trophy mounts](/janstehno/cotw-companion/wiki/Matmat's-multi-trophy-mounts)<br>
 [Loadouts](/janstehno/cotw-companion/wiki/Loadouts)<br>
 [Counters](/janstehno/cotw-companion/wiki/Counters)<br>
