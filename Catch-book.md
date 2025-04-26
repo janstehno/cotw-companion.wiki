@@ -9,9 +9,6 @@ You can use the `search bar` and `filter` the same way as any other in the app. 
 
 ### Bottom bar
 
-#### **Lightbulb**<br>
-This button will show a help screen. In case you need a quick reference of how the feature works, you can find it there.
-
 #### **Stats**<br>
 This button will show an analytics screen. The analytics screen shows you how many entries you have, as well as how many entries with certain trophy ratings you have, or how many entries with certain fur rarities you have.
 
