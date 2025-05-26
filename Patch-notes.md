@@ -11,7 +11,7 @@
 - merged Trophy lodge and Catch book features
 - updated all filters, some got an option to select between logical operations (and, or, and not)
 - moved Fast search to the home screen for easier and more convenient access
-- removed Loadouts feature (decided based on the survey)
+- removed Loadouts feature (based on the survey)
 - fixed minor issues
 
 ### 1.10.12 - Rapid Hunt Rifle Pack Update
