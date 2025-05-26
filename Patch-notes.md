@@ -1,5 +1,11 @@
 # Patch notes
 
+### 1.11.2 - QoL Update #4
+- reduced app size
+- updated basemaps to high resolution (based on survey)
+- removed recommended weapons for reserve (based on feedback)
+- fixed minor issues
+
 ### 1.11.1 - QoL Update #3
 - merged "very rare" and "rare" fur rarity into "rare" only - more information about fur rarity can be found [here](/janstehno/cotw-companion/wiki/Fur-Rarity)
 - merged Trophy lodge and Catch book features
