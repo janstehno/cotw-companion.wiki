@@ -1,5 +1,11 @@
 # Patch notes
 
+### 1.11.3
+- added changelog detail window
+- added Salzwiesen Park missions
+- fixed and updated data export feature
+- fixed minor issues
+
 ### 1.11.2 - QoL Update #4
 - reduced app size
 - updated basemaps to high resolution (based on survey)
