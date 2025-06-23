@@ -1,5 +1,13 @@
 # Patch notes
 
+### 1.11.4 Askiy Ridge Update
+- added information about Askiy Ridge Hunting Preserve
+- added search bar for multimounts
+- added animal filter for great ones
+- added animal filter for taxonomy-based in-game challenges
+- adjusted uncommon fur rarity range
+- fixed minor issues
+
 ### 1.11.3
 - added changelog detail window
 - added Salzwiesen Park missions
