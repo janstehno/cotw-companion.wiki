@@ -12,13 +12,13 @@ Fur rarity describes how difficult it is to obtain a specific type of animal fur
 - Common – Appears frequently across animals.
 
   - percentage range is `~16%` - `99.99%` for current in-game furs _(~12% - 99.99% in v1.11.3)_
-  - chance ranges from about `1 in 1` to `1 in 6` (1 in 1 to 1 in 8 in v1.11.3)
+  - chance ranges from about `1 in 1` to `1 in 6` _(1 in 1 to 1 in 8 in v1.11.3)_
   - easy to find
 
 - Uncommon – Appears in fewer animals.
 
   - percentage range is `~2.5%` - `~15%` for current in-game furs _(~2.5% - ~10% in v1.11.3)_
-  - chance ranges from about `1 in 7` to `1 in 40` (1 in 10 to 1 in 40 in v1.11.3)
+  - chance ranges from about `1 in 7` to `1 in 40` _(1 in 10 to 1 in 40 in v1.11.3)_
   - less frequent, but not rare
 
 - Rare – Very low appearance rate.
