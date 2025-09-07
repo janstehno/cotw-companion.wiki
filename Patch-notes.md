@@ -1,5 +1,9 @@
 # Patch notes
 
+### 1.11.5
+- added information about Pump, Flip and Fire Weapon Pack
+- added new furs for the Grey Wolf
+
 ### 1.11.4 Askiy Ridge Update
 - added information about Askiy Ridge Hunting Preserve
 - added search bar for multimounts
