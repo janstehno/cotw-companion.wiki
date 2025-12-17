@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.11.6
+- added updated information about the Gray Wolf
+- added new furs for the Moose
+- added information about the Desert Bighorn Sheep
+
 ### 1.11.5
 - added information about Pump, Flip and Fire Weapon Pack
 - added new furs for the Grey Wolf
