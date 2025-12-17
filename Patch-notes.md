@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.11.7
+- added information about Tòrr nan Sìthean Hunting Estate (except missions)
+- added new furs for the Red Deer, Roe Deer, and Wild Boar
+- added information about Wild Boar Great One
+
 ### 1.11.6
 - added updated information about the Gray Wolf
 - added new furs for the Moose
