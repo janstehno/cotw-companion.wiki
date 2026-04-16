@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.11.9
+- updated Fallow Deer fur variations
+- added information about Roe Deer Great One
+- added information about Multi-class Weapon Pack
+
 ### 1.11.8
 - added information about Game Feeder Pack 2
 - updated information about Mule Deer fur variations
