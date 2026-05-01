@@ -25,7 +25,7 @@ You can delete a created group by `swiping` it to the `left`. When deleting a gr
 ### Counter
 
 #### **Create counter**<br>
-To create a counter, you will need to open a created `group`. More on how to create the `group` is [here](#create-group). You can then create a `counter` by `tapping` the `+` button on the bottom bar. The app will show you a screen with a form. In this form, you can choose the `name` of the counter and the initial `value`. To add the counter to the `group`, you need to `tap` the `add` button at the bottom of the form.
+To create a counter, you will need to open a created `group`. More on how to create the `group` is [here](#create-group). You can then create a `counter` by `tapping` the `+` button on the bottom bar. The app will show you a screen with a form. In this form, you can choose the `name` of the counter, initial `value`, optionaly `color` and `icon`. To add the counter to the `group`, you need to `tap` the `add` button at the bottom of the form.
 
 #### **Edit counter**<br>
 You can edit a created counter the same way as the group. More information about this is [here](#edit-group).
@@ -34,7 +34,7 @@ You can edit a created counter the same way as the group. More information about
 You can delete a created counter the same way as the group. More information about this is [here](#delete-group).
 
 #### **Change the value**<br>
-You can change the value of the counter in two ways - up and down. You can increase the value by `tapping` the counter, and decrease the value by `double-tapping` the counter.
+You can change the value of the counter in two ways - up and down. You can increase the value by `tapping` the `+` button, and decrease the value by `tapping` the `-` button.
 
 ### Reorderable
 
