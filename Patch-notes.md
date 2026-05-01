@@ -1,5 +1,9 @@
 # Patch notes
 
+### 1.11.10
+- updated Counters feature
+- fixed minor issues
+
 ### 1.11.9
 - updated Fallow Deer fur variations
 - added information about Roe Deer Great One
