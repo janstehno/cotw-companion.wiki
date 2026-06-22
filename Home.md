@@ -19,4 +19,5 @@
 ### Other
 [Settings](/janstehno/cotw-companion/wiki/Settings)<br>
 [Patch notes](/janstehno/cotw-companion/wiki/Patch-notes)<br>
+[Update process](/janstehno/cotw-companion/wiki/Update-process)<br>
 [FAQ](/janstehno/cotw-companion/wiki/FAQ)<br>
