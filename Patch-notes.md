@@ -1,5 +1,12 @@
 # Patch notes
 
+### 1.11.11
+- added information about Intisuyu Hunting Reserve
+- added information about Tòrr nan Sìthean Hunting Estate missions
+- updated information about Mountain Goat
+- updated Matmat's multi trophy mounts list to show size and price
+- fixed issues with counters reorder functionality
+
 ### 1.11.10
 - updated Counters feature
 - fixed minor issues
