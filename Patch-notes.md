@@ -1,6 +1,6 @@
 # Patch notes
 
-### 1.11.11
+### 1.11.11 Intisuyu Hunting Reserve Update
 - added information about Intisuyu Hunting Reserve
 - added information about Tòrr nan Sìthean Hunting Estate missions
 - updated information about Mountain Goat
