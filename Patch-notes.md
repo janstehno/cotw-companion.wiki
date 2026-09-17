@@ -1,5 +1,10 @@
 # Patch notes
 
+### 1.11.12
+- added information about Old West Weapon Pack
+- added diamond trophy score and max weight to the reserve's animal list
+- fixed various misleading information
+
 ### 1.11.11 Intisuyu Hunting Reserve Update
 - added information about Intisuyu Hunting Reserve
 - added information about Tòrr nan Sìthean Hunting Estate missions
