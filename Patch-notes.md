@@ -1,5 +1,8 @@
 # Patch notes
 
+### 1.11.13
+- added information about Taruca Great One
+
 ### 1.11.12
 - added information about Old West Weapon Pack
 - added diamond trophy score and max weight to the reserve's animal list
